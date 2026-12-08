@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Notes App</h1>
+
+    <section id="auth-section">
+      <h2 id="auth-title">Login</h2>
+      <input type="email" id="email" placeholder="Email">
+      <input type="password" id="password" placeholder="Password (6+ characters)">
+      <button id="auth-btn">Login</button>
+      <p class="switch">
+        <span id="switch-text">No account?</span>
+        <a href="#" id="switch-link">Register</a>
+      </p>
+      <p id="auth-message" class="message"></p>
+    </section>
+
+    <section id="notes-section" class="hidden">
+      <div class="top-bar">
+        <h2>Your Notes</h2>
+        <button id="logout-btn" class="secondary">Logout</button>
+      </div>
+      <input type="text" id="note-title" placeholder="Title">
+      <textarea id="note-content" placeholder="Write something..."></textarea>
+      <div class="form-buttons">
+        <button id="save-btn">Add Note</button>
+        <button id="cancel-btn" class="secondary hidden">Cancel edit</button>
+      </div>
+      <p id="notes-message" class="message"></p>
+      <ul id="notes-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
